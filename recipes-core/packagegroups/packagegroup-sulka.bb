@@ -15,6 +15,7 @@ RDEPENDS:${PN} = "\
     nftables \
     nftables-configuration \
     passwdqc \
+    procps-sysctl \
     sudo \
 "
 
